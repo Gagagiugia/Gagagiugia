@@ -1,17 +1,4 @@
 {
-  "0ff3937768c1ddfcae79630ccd503397": {
-    "home": "Al-Kholood",
-    "away": "Al-Hilal",
-    "league": "Saudi Pro League - soccer_saudi_arabia_pro_league",
-    "odd_home": 76.0,
-    "odd_away": 19.0,
-    "commence_time": "2026-12-11T14:52:00Z",
-    "timestamp": "2026-12-11T17:01:09.900716+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  },
   "ef7eb39e41242319b840bb97a534ef55": {
     "home": "Al-Ittihad",
     "away": "Al-Ahli",
@@ -19,7 +6,7 @@
     "odd_home": 2.95,
     "odd_away": 2.08,
     "commence_time": "2026-12-11T17:30:00Z",
-    "timestamp": "2026-12-11T17:01:09.900716+00:00",
+    "timestamp": "2026-12-11T17:05:48.350278+00:00",
     "pre_alert_sent": false,
     "alert_sent": false,
     "last_side": null,
