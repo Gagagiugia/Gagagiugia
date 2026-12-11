@@ -1,25 +1,12 @@
 {
-  "ef7eb39e41242319b840bb97a534ef55": {
-    "home": "Al-Ittihad",
-    "away": "Al-Ahli",
-    "league": "Saudi Pro League - soccer_saudi_arabia_pro_league",
-    "odd_home": 35.0,
-    "odd_away": 20.0,
-    "commence_time": "2026-12-11T17:30:00Z",
-    "timestamp": "2026-12-11T19:40:43.537732+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  },
   "09aa4e210af3ea2998add303d84af93f": {
     "home": "Almer\u00eda",
     "away": "Albacete",
     "league": "La Liga 2 - Spain - soccer_spain_segunda_division",
-    "odd_home": 2.9,
-    "odd_away": 2.12,
+    "odd_home": 3.1,
+    "odd_away": 2.08,
     "commence_time": "2026-12-11T19:30:00Z",
-    "timestamp": "2026-12-11T19:40:43.537732+00:00",
+    "timestamp": "2026-12-11T19:45:40.740021+00:00",
     "pre_alert_sent": false,
     "alert_sent": false,
     "last_side": null,
