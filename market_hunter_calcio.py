@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Market Hunter Calcio – Venerdì Edition (Fix Timezone)
+Market Hunter Calcio – Venerdì Edition (Fix Timezone + Debug)
 """
 
 import os, json, csv, logging, requests, sys
@@ -20,35 +20,43 @@ HOURS_BEFORE_KICKOFF = 2
 AMBIGUOUS_MINUTES = 30
 
 TARGET_SPORT_KEYS = [
-    # Leghe storiche
+    # === LEGHE MINORI / SECONDE DIVISIONI ATTIVE ORA (dicembre) ===
+    "soccer_italy_serie_b",
+    "soccer_germany_bundesliga2",
+    "soccer_germany_liga3",
+    "soccer_france_ligue_two",
+    "soccer_spain_segunda_division",
+    "soccer_england_league1",
+    "soccer_england_league2",
+    "soccer_efl_champ",
+    "soccer_australia_aleague",
+
+    # === LEGHE MEDIO-MINORI / STORICAMENTE UTILI ===
+    "soccer_saudi_arabia_pro_league",
+    "soccer_belgium_first_div",
+    "soccer_spl",
+    "soccer_switzerland_superleague",
+    "soccer_austria_bundesliga",
+    "soccer_turkey_super_league",
+    "soccer_portugal_primeira_liga",
+    "soccer_netherlands_eredivisie",
+
+    # === COPPE ===
+    "soccer_germany_dfb_pokal",
+    "soccer_fa_cup",
+    "soccer_england_efl_cup",
+
+    # === LEGHE IN PAUSA INVERNALE (torneranno attive in primavera) ===
     "soccer_sweden_allsvenskan",
     "soccer_sweden_superettan",
     "soccer_norway_eliteserien",
     "soccer_denmark_superliga",
     "soccer_finland_veikkausliiga",
-    "soccer_saudi_arabia_pro_league",
-    "soccer_spain_segunda_division",
+    "soccer_league_of_ireland",
+    "soccer_poland_ekstraklasa",
     "soccer_russia_premier_league",
     "soccer_argentina_primera_division",
     "soccer_brazil_campeonato",
-    "soccer_league_of_ireland",
-    "soccer_germany_dfb_pokal",
-    # Nuove leghe candidate
-    "soccer_italy_serie_c",
-    "soccer_italy_serie_d",
-    "soccer_italy_primavera_1",
-    "soccer_germany_2_bundesliga",
-    "soccer_germany_regionalliga",
-    "soccer_france_ligue_2",
-    "soccer_france_national",
-    "soccer_england_national_league",
-    "soccer_spain_segunda_division_b",
-    "soccer_portugal_segunda_liga",
-    "soccer_turkey_1_lig",
-    "soccer_greece_super_league_2",
-    "soccer_argentina_primera_nacional",
-    "soccer_brazil_serie_b",
-    "soccer_chile_primera_b",
 ]
 
 def is_monitoring_window():
@@ -97,6 +105,14 @@ def fetch_odds():
             logging.error(f"HTTP {resp.status_code}: {resp.text}")
             return []
         data = resp.json()
+
+        # === DEBUG: quanti game arrivano e quali sport_key esistono ===
+        logging.info(f"API raw games: {len(data)}")
+        present_keys = sorted({g.get("sport_key") for g in data if g.get("sport_key")})
+        logging.info(f"Sport keys presenti: {present_keys}")
+        matched_keys = sorted({k for k in present_keys if k in TARGET_SPORT_KEYS})
+        logging.info(f"Sport keys che matchano TARGET: {matched_keys}")
+
         matches = []
         for game in data:
             sport_key = game.get("sport_key")
@@ -144,9 +160,7 @@ def check_crashes(state, current_matches, now):
     for m in current_matches:
         if m.get("commence_time"):
             try:
-                # kickoff è timezone-aware (UTC)
                 kickoff = datetime.fromisoformat(m["commence_time"].replace("Z", "+00:00"))
-                # Anche now è timezone-aware (UTC), quindi la sottrazione funziona
                 if (kickoff - now).total_seconds() > HOURS_BEFORE_KICKOFF * 3600:
                     continue
             except Exception as e:
@@ -246,7 +260,7 @@ def save_bet(bets, alert):
     for b in bets:
         if b["fixture_id"] == fid and b["side"] == side and b["predicted_winner"] == alert["predicted"]:
             return bets
-    
+
     bets.append({
         "fixture_id": fid,
         "home_team": alert["home"],
@@ -306,7 +320,6 @@ if __name__ == "__main__":
     matches = fetch_odds()
     logging.info(f"Trovate {len(matches)} partite nei campionati target")
 
-    # FIX: now è timezone-aware (UTC) per combaciare con kickoff
     now = datetime.now(timezone.utc)
     alerts, new_state = check_crashes(state, matches, now)
 
