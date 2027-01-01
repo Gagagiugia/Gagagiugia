@@ -46,5 +46,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "c2c4d53007241811003b83d4ead8613f",
+    "home_team": "Wimbledon",
+    "away_team": "Peterborough United",
+    "predicted_winner": "Peterborough United",
+    "odd_at_crash": 1.5,
+    "crash_percent": 38.78,
+    "timestamp": "2027-01-01T15:31:04.616398+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]

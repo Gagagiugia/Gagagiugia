@@ -3,3 +3,4 @@ fixture_id,Data,Ora,Tipo,Campionato,Squadra casa,Squadra ospite,Pronostico,Quota
 5b81cd2df3e19c274d7ffdd0519c5c16,2027-01-01,15:10:47,pre_alert,Championship - soccer_efl_champ,Southampton,Cardiff City,Southampton,1.85,1.68,9.19,3.7,2027-01-01T15:00:00Z,,,No
 f965485de2969e890fa437e73a1855f3,2027-01-01,15:15:46,definitive,Championship - soccer_efl_champ,Wrexham AFC,Bolton Wanderers,Bolton Wanderers,3.00,1.67,44.33,3.25,2027-01-01T15:00:00Z,,,No
 9db614aa2f2d00917bc7e7b8f09b820c,2027-01-01,15:21:10,definitive,Championship - soccer_efl_champ,Derby County,Blackburn Rovers,Blackburn Rovers,2.80,1.55,44.64,3.4,2027-01-01T15:00:00Z,,,No
+c2c4d53007241811003b83d4ead8613f,2027-01-01,15:31:04,definitive,League 1 - soccer_england_league1,Wimbledon,Peterborough United,Peterborough United,2.45,1.50,38.78,3.85,2027-01-01T15:00:00Z,,,No
