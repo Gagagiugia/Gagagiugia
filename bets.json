@@ -94,5 +94,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "1323e96ca5f5d46fdf6d666476445969",
+    "home_team": "Reading",
+    "away_team": "Milton Keynes Dons",
+    "predicted_winner": "Milton Keynes Dons",
+    "odd_at_crash": 1.57,
+    "crash_percent": 56.39,
+    "timestamp": "2027-01-01T16:15:51.570920+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]
