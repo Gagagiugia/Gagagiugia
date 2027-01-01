@@ -1,17 +1,4 @@
 {
-  "2187e3c5549d38c194f610bb4bdabc42": {
-    "home": "Al-Nassr",
-    "away": "Al-Hilal",
-    "league": "Saudi Pro League - soccer_saudi_arabia_pro_league",
-    "odd_home": 100.0,
-    "odd_away": 1.02,
-    "commence_time": "2027-01-01T16:30:00Z",
-    "timestamp": "2027-01-01T18:35:43.783189+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  },
   "034a89f890744ec2a0a8d455e3990c1f": {
     "home": "Burnley",
     "away": "Sheffield United",
@@ -19,7 +6,7 @@
     "odd_home": 23.0,
     "odd_away": 1.01,
     "commence_time": "2027-01-01T17:30:00Z",
-    "timestamp": "2027-01-01T18:35:43.783189+00:00",
+    "timestamp": "2027-01-01T18:40:46.250040+00:00",
     "pre_alert_sent": false,
     "alert_sent": false,
     "last_side": null,
