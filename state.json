@@ -1,15 +1,1 @@
-{
-  "034a89f890744ec2a0a8d455e3990c1f": {
-    "home": "Burnley",
-    "away": "Sheffield United",
-    "league": "Championship - soccer_efl_champ",
-    "odd_home": 1.0,
-    "odd_away": 100.0,
-    "commence_time": "2027-01-01T17:30:00Z",
-    "timestamp": "2027-01-01T19:35:46.940090+00:00",
-    "pre_alert_sent": false,
-    "alert_sent": false,
-    "last_side": null,
-    "last_alert_time": null
-  }
-}
+{}
