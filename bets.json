@@ -34,5 +34,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "9db614aa2f2d00917bc7e7b8f09b820c",
+    "home_team": "Derby County",
+    "away_team": "Blackburn Rovers",
+    "predicted_winner": "Blackburn Rovers",
+    "odd_at_crash": 1.55,
+    "crash_percent": 44.64,
+    "timestamp": "2027-01-01T15:21:11.180492+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]
