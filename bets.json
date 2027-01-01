@@ -22,5 +22,17 @@
     "result": "pending",
     "tipo": "pre_alert",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "f965485de2969e890fa437e73a1855f3",
+    "home_team": "Wrexham AFC",
+    "away_team": "Bolton Wanderers",
+    "predicted_winner": "Bolton Wanderers",
+    "odd_at_crash": 1.67,
+    "crash_percent": 44.33,
+    "timestamp": "2027-01-01T15:15:46.575045+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]
