@@ -106,5 +106,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "d44890986d8189499206ebf9f5527a07",
+    "home_team": "Grimsby Town",
+    "away_team": "Tranmere Rovers",
+    "predicted_winner": "Tranmere Rovers",
+    "odd_at_crash": 1.63,
+    "crash_percent": 9.94,
+    "timestamp": "2027-01-01T16:25:35.979757+00:00",
+    "result": "pending",
+    "tipo": "pre_alert",
+    "ambiguous": false
   }
 ]
