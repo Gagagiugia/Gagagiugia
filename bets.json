@@ -70,5 +70,29 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "9efcfab98311d6391e2fb8971c859cfe",
+    "home_team": "Newport County",
+    "away_team": "Barnet",
+    "predicted_winner": "Newport County",
+    "odd_at_crash": 1.46,
+    "crash_percent": 50.84,
+    "timestamp": "2027-01-01T15:45:47.344673+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
+  },
+  {
+    "fixture_id": "f33d4a8301b7682960a6334a4842e206",
+    "home_team": "Wigan Athletic",
+    "away_team": "Bradford City",
+    "predicted_winner": "Wigan Athletic",
+    "odd_at_crash": 1.63,
+    "crash_percent": 49.06,
+    "timestamp": "2027-01-01T15:45:47.694587+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]
