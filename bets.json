@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "fixture_id": "8987f1f4432e921abc515dfdad9db685",
+    "home_team": "York City",
+    "away_team": "Salford City",
+    "predicted_winner": "York City",
+    "odd_at_crash": 1.6,
+    "crash_percent": 30.43,
+    "timestamp": "2027-01-01T15:05:35.122784+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
+  }
+]
