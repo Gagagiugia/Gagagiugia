@@ -10,5 +10,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "5b81cd2df3e19c274d7ffdd0519c5c16",
+    "home_team": "Southampton",
+    "away_team": "Cardiff City",
+    "predicted_winner": "Southampton",
+    "odd_at_crash": 1.68,
+    "crash_percent": 9.19,
+    "timestamp": "2027-01-01T15:10:49.111288+00:00",
+    "result": "pending",
+    "tipo": "pre_alert",
+    "ambiguous": false
   }
 ]
