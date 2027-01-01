@@ -58,5 +58,17 @@
     "result": "pending",
     "tipo": "definitive",
     "ambiguous": false
+  },
+  {
+    "fixture_id": "2b6b1e061864a59d84c05cd379520c95",
+    "home_team": "Blackpool",
+    "away_team": "Doncaster Rovers",
+    "predicted_winner": "Blackpool",
+    "odd_at_crash": 1.67,
+    "crash_percent": 40.36,
+    "timestamp": "2027-01-01T15:36:01.531331+00:00",
+    "result": "pending",
+    "tipo": "definitive",
+    "ambiguous": false
   }
 ]
