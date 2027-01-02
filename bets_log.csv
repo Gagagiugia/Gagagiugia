@@ -1,11 +1,11 @@
 fixture_id,Data,Ora,Tipo,Campionato,Squadra casa,Squadra ospite,Pronostico,Quota prima,Quota dopo,Calo %,Quota pareggio,Data Match (UTC),Risultato reale,Esito,Ambiguità
-8987f1f4432e921abc515dfdad9db685,2027-01-01,15:05:34,definitive,League 2 - soccer_england_league2,York City,Salford City,York City,2.30,1.60,30.43,4.0,2027-01-01T15:00:00Z,,,No
-5b81cd2df3e19c274d7ffdd0519c5c16,2027-01-01,15:10:47,pre_alert,Championship - soccer_efl_champ,Southampton,Cardiff City,Southampton,1.85,1.68,9.19,3.7,2027-01-01T15:00:00Z,,,No
-f965485de2969e890fa437e73a1855f3,2027-01-01,15:15:46,definitive,Championship - soccer_efl_champ,Wrexham AFC,Bolton Wanderers,Bolton Wanderers,3.00,1.67,44.33,3.25,2027-01-01T15:00:00Z,,,No
-9db614aa2f2d00917bc7e7b8f09b820c,2027-01-01,15:21:10,definitive,Championship - soccer_efl_champ,Derby County,Blackburn Rovers,Blackburn Rovers,2.80,1.55,44.64,3.4,2027-01-01T15:00:00Z,,,No
-c2c4d53007241811003b83d4ead8613f,2027-01-01,15:31:04,definitive,League 1 - soccer_england_league1,Wimbledon,Peterborough United,Peterborough United,2.45,1.50,38.78,3.85,2027-01-01T15:00:00Z,,,No
-2b6b1e061864a59d84c05cd379520c95,2027-01-01,15:36:00,definitive,League 1 - soccer_england_league1,Blackpool,Doncaster Rovers,Blackpool,2.80,1.67,40.36,3.55,2027-01-01T15:00:00Z,,,No
-9efcfab98311d6391e2fb8971c859cfe,2027-01-01,15:45:46,definitive,League 2 - soccer_england_league2,Newport County,Barnet,Newport County,2.97,1.46,50.84,3.54,2027-01-01T15:00:00Z,,,No
-f33d4a8301b7682960a6334a4842e206,2027-01-01,15:45:46,definitive,League 1 - soccer_england_league1,Wigan Athletic,Bradford City,Wigan Athletic,3.20,1.63,49.06,3.25,2027-01-01T15:00:00Z,,,No
-1323e96ca5f5d46fdf6d666476445969,2027-01-01,16:15:51,definitive,League 1 - soccer_england_league1,Reading,Milton Keynes Dons,Milton Keynes Dons,3.60,1.57,56.39,3.15,2027-01-01T15:00:00Z,,,No
-d44890986d8189499206ebf9f5527a07,2027-01-01,16:25:35,pre_alert,League 2 - soccer_england_league2,Grimsby Town,Tranmere Rovers,Tranmere Rovers,1.81,1.63,9.94,2.99,2027-01-01T15:00:00Z,,,No
+8987f1f4432e921abc515dfdad9db685,2027-01-01,15:05:34,definitive,League 2 - soccer_england_league2,York City,Salford City,York City,2.30,1.60,30.43,4.0,2027-01-01T15:00:00Z,1-2,lost,No
+5b81cd2df3e19c274d7ffdd0519c5c16,2027-01-01,15:10:47,pre_alert,Championship - soccer_efl_champ,Southampton,Cardiff City,Southampton,1.85,1.68,9.19,3.7,2027-01-01T15:00:00Z,2-1,won,No
+f965485de2969e890fa437e73a1855f3,2027-01-01,15:15:46,definitive,Championship - soccer_efl_champ,Wrexham AFC,Bolton Wanderers,Bolton Wanderers,3.00,1.67,44.33,3.25,2027-01-01T15:00:00Z,1-2,won,No
+9db614aa2f2d00917bc7e7b8f09b820c,2027-01-01,15:21:10,definitive,Championship - soccer_efl_champ,Derby County,Blackburn Rovers,Blackburn Rovers,2.80,1.55,44.64,3.4,2027-01-01T15:00:00Z,1-1,lost,No
+c2c4d53007241811003b83d4ead8613f,2027-01-01,15:31:04,definitive,League 1 - soccer_england_league1,Wimbledon,Peterborough United,Peterborough United,2.45,1.50,38.78,3.85,2027-01-01T15:00:00Z,0-3,won,No
+2b6b1e061864a59d84c05cd379520c95,2027-01-01,15:36:00,definitive,League 1 - soccer_england_league1,Blackpool,Doncaster Rovers,Blackpool,2.80,1.67,40.36,3.55,2027-01-01T15:00:00Z,2-2,lost,No
+9efcfab98311d6391e2fb8971c859cfe,2027-01-01,15:45:46,definitive,League 2 - soccer_england_league2,Newport County,Barnet,Newport County,2.97,1.46,50.84,3.54,2027-01-01T15:00:00Z,2-0,won,No
+f33d4a8301b7682960a6334a4842e206,2027-01-01,15:45:46,definitive,League 1 - soccer_england_league1,Wigan Athletic,Bradford City,Wigan Athletic,3.20,1.63,49.06,3.25,2027-01-01T15:00:00Z,1-1,lost,No
+1323e96ca5f5d46fdf6d666476445969,2027-01-01,16:15:51,definitive,League 1 - soccer_england_league1,Reading,Milton Keynes Dons,Milton Keynes Dons,3.60,1.57,56.39,3.15,2027-01-01T15:00:00Z,0-1,won,No
+d44890986d8189499206ebf9f5527a07,2027-01-01,16:25:35,pre_alert,League 2 - soccer_england_league2,Grimsby Town,Tranmere Rovers,Tranmere Rovers,1.81,1.63,9.94,2.99,2027-01-01T15:00:00Z,3-2,lost,No
